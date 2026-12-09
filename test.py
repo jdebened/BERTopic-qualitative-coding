@@ -71,10 +71,19 @@ def evaluate_topic_models(file_list):
     return comparison_df
 
 # To run:
-files = ['org/llm-contentnews_topic_info.tsv', 
-         'new/llama_content_topic_info.tsv',
-         'modified/llama_content_topic_info.tsv',
-         'modified/seeds_content_topic_info_0.tsv', 
-         'modified/semisup_content_topic_info.tsv']
+# files = ['org/llm-contentnews_topic_info.tsv', 
+#          'new/llama_content_topic_info.tsv',
+#          'modified/llama_content_topic_info.tsv',
+#          'modified/seeds_content_topic_info_0.tsv', 
+#          'modified/semisup_content_topic_info.tsv']
+files = [
+    "education/outlier_variable/llama_content_topic_info.tsv",
+    "education/outlier_5/llama_content_topic_info.tsv",
+    "education/outlier_10/llama_content_topic_info.tsv",
+    "education/outlier_15/llama_content_topic_info.tsv",
+    "education/outlier_20/llama_content_topic_info.tsv",
+    "education/outlier_25/llama_content_topic_info.tsv",
+    "education/outlier_30/llama_content_topic_info.tsv",
+]
 results = evaluate_topic_models(files)
-print(results)
+print(results.to_string(index=False, max_cols=None, max_colwidth=None))

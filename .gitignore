@@ -2,6 +2,7 @@ slurm*
 llm_label
 20_newsgroups
 MTS-Dialog_Data
+Palta-Education_Data
 sentence-transformers
 sentence_transformers
 llama2
@@ -23,3 +24,4 @@ modified
 requirements.txt
 env.yml
 mts/**/*.txt
+education/
